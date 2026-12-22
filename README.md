@@ -35,6 +35,27 @@ Click **Connect** and sign in with your BoomReddit account (free to connect).
 gemini extensions install https://github.com/barotdhrumil21/boomreddit-gemini-extension
 ```
 
+## What this plugin's tools can do
+
+Every tool in this plugin operates within your authenticated BoomReddit workspace:
+
+- **Read & research**: Inspect your account status and usage (`check_account_status`, `get_usage`), analyze a website (`analyze_website`), list and inspect projects (`list_projects`, `get_project`, `get_project_summary`), browse discovered Reddit threads (`list_opportunities`, `get_opportunity`), check scan progress (`get_scan_status`), and read your saved brand voice (`get_voice`).
+- **Create & update workspace records**: Create or update projects (`create_project`, `update_project`), update your brand voice (`update_voice`), generate reply drafts inside BoomReddit (`draft_reply`), and update opportunity status such as saved, replied, or dismissed (`set_opportunity_status`).
+- **Run discovery scans**: Start a new Reddit discovery scan for a project (`start_scan`).
+- **Checkout link generation (no automatic billing)**: `get_checkout_link` generates a hosted Dodo Payments checkout URL for BoomReddit Scanner so you can review and complete payment in your browser. It **never** charges you automatically or accesses payment methods.
+- **Feedback**: `report_bug` and `request_feature` send a bug report or feature request to the BoomReddit team only when you explicitly ask.
+- **What this plugin cannot do**: There are **zero destructive tools** and **zero Reddit posting tools**. BoomReddit never posts comments, submits threads, sends DMs, or votes on Reddit on your behalf.
+
+## Claude plugin
+
+This repository is a Claude plugin bundling the BoomReddit MCP server with three skills:
+
+- **find-reddit-leads**: surface high-intent Reddit threads asking for recommendations or solutions in your market.
+- **competitor-radar**: summarize competitor mentions, user frustrations, and alternative-seeking threads.
+- **draft-helpful-reply**: draft a community-friendly reply in your brand voice for you to review and post manually.
+
+To test it locally in Claude Code, clone this repository and run `claude --plugin-dir ./boomreddit-mcp`.
+
 ## Tools (19)
 
 - **Discovery & Research**: `analyze_website`, `list_projects`, `get_project`, `get_project_summary`, `list_opportunities`, `get_opportunity`, `start_scan`, `get_scan_status`
