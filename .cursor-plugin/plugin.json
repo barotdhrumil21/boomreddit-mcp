@@ -1,0 +1,24 @@
+﻿{
+  "name": "boomreddit",
+  "displayName": "BoomReddit — Reddit Marketing & Lead Finder",
+  "version": "1.0.0",
+  "description": "Find high-intent Reddit threads where buyers ask for what you sell, track competitor mentions, and draft helpful replies in your voice. Never posts to Reddit. OAuth 2.1 sign-in, no API key to paste.",
+  "author": {
+    "name": "BoomReddit",
+    "email": "support@boomreddit.com"
+  },
+  "homepage": "https://boomreddit.com",
+  "repository": "https://github.com/barotdhrumil21/boomreddit-mcp",
+  "license": "MIT",
+  "logo": "https://boomreddit.com/logo-512.png",
+  "keywords": [
+    "reddit",
+    "marketing",
+    "lead-generation",
+    "competitor-monitoring",
+    "social-listening",
+    "mcp"
+  ],
+  "category": "marketing",
+  "mcpServers": "./.mcp.json"
+}

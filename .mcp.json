@@ -1,0 +1,8 @@
+﻿{
+  "mcpServers": {
+    "boomreddit": {
+      "type": "http",
+      "url": "https://mcp.boomreddit.com/mcp"
+    }
+  }
+}
