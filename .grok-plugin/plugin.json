@@ -1,0 +1,15 @@
+﻿{
+  "name": "boomreddit",
+  "version": "1.0.0",
+  "description": "Find high-intent Reddit threads where buyers ask for what you sell, track competitor mentions, and draft helpful replies in your voice. Never posts to Reddit.",
+  "author": {
+    "name": "BoomReddit",
+    "email": "support@boomreddit.com",
+    "url": "https://boomreddit.com"
+  },
+  "homepage": "https://boomreddit.com/ai-connector/",
+  "repository": "https://github.com/barotdhrumil21/boomreddit-mcp",
+  "license": "MIT",
+  "keywords": ["boomreddit", "boomreddit mcp"],
+  "mcpServers": "./.mcp.json"
+}
