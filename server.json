@@ -3,11 +3,11 @@
   "name": "com.boomreddit/boomreddit",
   "title": "BoomReddit",
   "description": "Find high-intent Reddit threads, track competitor mentions, and draft helpful replies.",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "websiteUrl": "https://boomreddit.com/ai-connector/",
   "icons": [
     {
-      "src": "https://boomreddit.com/logo-512.png",
+      "src": "https://raw.githubusercontent.com/barotdhrumil21/boomreddit-mcp/main/logo.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
